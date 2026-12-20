@@ -16,5 +16,9 @@ print("Decimal number:", a)
 print("Binary representation:", b)
 ```
 ## Output
-
+```
+Decimal number: 16
+Binary representation: 0b10000
+```
 ## Result
+Successfully Resolved.
